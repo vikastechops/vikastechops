@@ -131,15 +131,15 @@ B.Tech – Computer Science and Engineering (Data Science)
 ## `GITHUB ACTIVITY`
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DEVULAPALLY1&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vikastechops&theme=github_dark" />
 </p>
 
 ---
 
 ## `CONNECT WITH ME`
 
-- **GitHub:** [DEVULAPALLY1](https://github.com/DEVULAPALLY1)
-- **LinkedIn:** [vikastechops](https://www.linkedin.com/in/vikastechops/)
+- **GitHub:** [vikastechops](https://github.com/vikastechops)
+- **LinkedIn:** [vikastechops (https://www.linkedin.com/in/vikastechops/)
 
 ---
 
